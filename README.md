@@ -2,11 +2,17 @@
 
 # Brisa Configurações
 
+<p align="center"><img src="docs/tela.png" width="80%" alt="Captura de tela no tablet"></p>
+
 Configurações do sistema: tela, som, Wi-Fi, toque, data e hora, jogos, atualizações.
 
 Faz parte do **[Brisa OS](https://github.com/Brisa-OS/brisa-os)**, sistema Linux leve e feito para toque para o
 tablet Ainol Novo 7 (Allwinner A13). O desenvolvimento acontece no `brisa-os`; este repositório é uma cópia
 sincronizada a cada publicação, para quem quer estudar ou reaproveitar só este programa.
+
+## Como usar
+
+As seções ficam à esquerda (Tela, Energia e bateria, Som, Wi-Fi, Toque e teclado, Data e hora, Apps padrão, Jogos, Sistema, Atualizações, USB) e as opções à direita, com alvos grandes para o dedo
 
 ## Hardware
 
